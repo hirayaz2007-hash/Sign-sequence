@@ -9,4 +9,5 @@ and builds them into a sentence.
 2. py -3.11 -m pip install -r requirements.txt
 3. py -3.11 -m streamlit run app.py
 
-Requires a webcam.# Sign-sequence
+# Sign-sequence 
+Requires a webcam.
