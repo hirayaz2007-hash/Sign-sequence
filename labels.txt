@@ -1,0 +1,6 @@
+0 Hello
+1 Thankyou
+2 Please
+3 Sorry
+4 Nice
+5 No Sign
